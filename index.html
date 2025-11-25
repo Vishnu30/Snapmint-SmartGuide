@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Snapmint SmartGuide · Pro Chatbot Demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <h1>Snapmint SmartGuide · Pro shopping &amp; EMI assistant</h1>
+      <p>
+        Concept chatbot built to show how I&apos;d improve Snapmint&apos;s shopping and post-purchase experience as a Product Manager.
+        It&apos;s a static, front-end only prototype that could sit inside the Snapmint website or app webviews.
+      </p>
+    </section>
+  </main>
+
+  <button class="sg-launcher" id="sg-launcher" aria-label="Open Snapmint SmartGuide">
+    <span class="sg-launcher-dot"></span>
+    <span class="sg-launcher-label">SmartGuide</span>
+  </button>
+
+  <section class="sg-wrapper" id="sg-wrapper" aria-label="Snapmint SmartGuide chatbot">
+    <div class="sg-card">
+      <header class="sg-header">
+        <div class="sg-brand">
+          <div class="sg-logo-dot"></div>
+          <div>
+            <h2>Snapmint SmartGuide</h2>
+            <p>Pro assistant for shopping, EMIs &amp; orders</p>
+          </div>
+        </div>
+        <button class="sg-close" id="sg-close" aria-label="Close chatbot">✕</button>
+      </header>
+
+      <nav class="sg-nav" id="sg-nav">
+        <button class="sg-nav-btn active" data-mode="shop">Shop</button>
+        <button class="sg-nav-btn" data-mode="emi">EMI planner</button>
+        <button class="sg-nav-btn" data-mode="orders">Orders</button>
+        <button class="sg-nav-btn" data-mode="eligibility">Eligibility</button>
+      </nav>
+
+      <div class="sg-body" id="sg-body"></div>
+      <div class="sg-secondary" id="sg-secondary"></div>
+      <div class="sg-suggestions" id="sg-suggestions"></div>
+
+      <form class="sg-input-bar" id="sg-input-form">
+        <input
+          id="sg-input"
+          type="text"
+          autocomplete="off"
+          placeholder="Ask about EMIs, orders, returns, eligibility..."
+        />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
